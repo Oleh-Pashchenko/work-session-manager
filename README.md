@@ -14,17 +14,19 @@ A VS Code extension to help developers manage their working time effectively usi
 
 ## Installation
 
-### From VS Code Marketplace (Recommended) - Coming Soon!
+### From VS Code Marketplace (Recommended)
 
-The extension will soon be available on the VS Code Marketplace for easy installation:
+[Install Work Session Manager from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=WorkSessionManager.work-session-manager).
 
-1. Open VS Code
-2. Go to Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-3. Search for "Work Session Manager"
-4. Click "Install"
-5. The extension will be ready to use immediately
+1. Open VS Code and go to Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`).
+2. Search for `WorkSessionManager.work-session-manager`.
+3. Select **Work Session Manager** and click **Install**.
 
-*Currently, please use the manual installation method below.*
+Alternatively, run this command if the VS Code CLI is available:
+
+```bash
+code --install-extension WorkSessionManager.work-session-manager
+```
 
 ### Manual Installation from Source
 
@@ -41,7 +43,7 @@ If you want to install from source or contribute to development:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/work-session-manager/work-session-manager.git
+   git clone https://github.com/Oleh-Pashchenko/work-session-manager.git
    cd work-session-manager
    ```
 
@@ -221,7 +223,7 @@ This extension is open source. Feel free to contribute by:
 
 ## License
 
-MIT License - see LICENSE file for details.
+MIT License - see [LICENSE.md](LICENSE.md) for details.
 
 ## Changelog
 
